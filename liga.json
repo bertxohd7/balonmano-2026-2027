@@ -706,17 +706,17 @@
     },
     {
       "id": "k6ovjuxl",
+      "group": "B",
       "homeId": "oo5teqc9",
       "awayId": "rw5jbhwc",
       "homeGoals": null,
       "awayGoals": null,
       "date": "2026-12-19",
-      "time": "",
+      "time": "09:00",
       "round": "8",
       "venue": "",
       "mapsUrl": "",
-      "note": "",
-      "group": "B"
+      "note": ""
     },
     {
       "id": "w2bc6nqk",
@@ -734,17 +734,17 @@
     },
     {
       "id": "w6lq6e6f",
+      "group": "B",
       "homeId": "gqock8b8",
       "awayId": "00s7tl9q",
       "homeGoals": null,
       "awayGoals": null,
       "date": "2026-12-19",
-      "time": "",
+      "time": "13:00",
       "round": "8",
       "venue": "",
       "mapsUrl": "",
-      "note": "",
-      "group": "B"
+      "note": ""
     },
     {
       "id": "bl74apuq",
@@ -1829,8 +1829,8 @@
       "group": "A",
       "homeId": "zo9ljc71",
       "awayId": "kbsgud1x",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 3,
       "date": "2026-12-12",
       "time": "12:00",
       "round": "7",
@@ -2868,7 +2868,7 @@
       "homeGoals": null,
       "awayGoals": null,
       "date": "2026-12-19",
-      "time": "",
+      "time": "12:00",
       "round": "8",
       "venue": "",
       "mapsUrl": "",
@@ -2910,7 +2910,7 @@
       "homeGoals": null,
       "awayGoals": null,
       "date": "2026-12-19",
-      "time": "",
+      "time": "11:15",
       "round": "8",
       "venue": "",
       "mapsUrl": "",
@@ -3481,5 +3481,5 @@
   "pointsDraw": 1,
   "pointsLoss": 0,
   "editingMatchId": null,
-  "activeGroup": "B"
+  "activeGroup": "C"
 }
